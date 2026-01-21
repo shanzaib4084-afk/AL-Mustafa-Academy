@@ -448,14 +448,75 @@ button{
         left: 13px;
     }
 
-    .my-footer{
-        /* padding: 15px 0px; */
-    }
-
+    
     .footer-cards{
         width: 25%;
     }
 
+    .our-courses > p > a{
+        text-decoration: none;
+    }
+
+    .explore{
+        width: 15%;
+    }
+    .explore p a{
+        text-decoration: none;        
+    }
+
+    .academy-footer{
+        width: 25%;
+    }
+    
+    #navbarMenu {
+  display: flex; /* default flex for desktop */
+  gap: 15px;
+}
+
+/* Hide the toggler on large screens */
+.navbar-toggler {
+  display: none;
+  background: none;
+  border: none;
+  font-size: 28px;
+  cursor: pointer;
+}
+
+/* Small screens (mobile) */
+@media (max-width: 576px) {
+  #navbarMenu {
+    display: none;  /* hide menu initially */
+    flex-direction: column;
+    width: 50%;
+    gap: 10px;
+    background-color: #f8f9fa; /* optional background */
+    position: absolute;
+    top: 40px; /* adjust based on navbar height */
+    left: 0;
+    padding: 10px;
+    z-index: 1000;
+  }
+
+  .navbar-toggler {
+    padding-top: 10px;
+    height: 50px;
+    display: flex;
+    justify-content: center ;
+    align-items: center;
+  }
+
+  .my-navbar .navbar-title{
+    width: 80%;
+    display: flex;
+    flex-direction: column;
+}
+  .my-navbar{
+    display: flex;
+    justify-content: start;
+    align-items: start;
+    padding: 0px;
+}
+}
 
 
 
