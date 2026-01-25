@@ -258,8 +258,9 @@ button{
         width: 80%;
     }
     .whoweare{
-        margin:50px 300px 50px 200px  ;
+        margin:50px 100px 50px 100px  ;
         display: flex;
+        gap: 30px;
     }
     .whoweare-content-points{
         width: 100%;
@@ -269,6 +270,10 @@ button{
         width: 80%;
         display: flex;
         gap: 20px;
+    }
+
+    .img-whoweare{
+        width: 100%;
     }
     
     
@@ -376,7 +381,7 @@ button{
         margin: 20px 100px;
         display: flex;
         justify-content: center;
-        gap: 20px;
+        gap: 40px;
         
     }
     
@@ -483,7 +488,7 @@ button{
 }
 
 /* Small screens (mobile) */
-@media (max-width: 576px) {
+@media (max-width: 992px) {
   #navbarMenu {
     display: flex;
     flex-direction: column;
@@ -498,6 +503,22 @@ button{
     padding: 0px;
     z-index: 1000;
   }
+
+  .navbar-list-items .navbar-list{
+    width: 100%;
+  }
+
+  .my-navbar .navbar-list-items .navbar-list > button{
+    background: linear-gradient(to right, blue, rgb(228, 87, 228));
+    color: white;
+    width: 100%;
+    font-family: sans-serif;
+    font-size: 14px;
+    padding: 8px;
+    border: none;
+    border-radius: 10px;
+    margin-left: 0px;
+}
 .navbar-toggler {
     width: 100%;
     padding-top: 10px;
@@ -526,36 +547,36 @@ button{
     font-family: sans-serif;
     color: white;
     display: flex;
-    align-items: center;
-    padding: 5px 10px 5px 10px;
+    padding: 10px 5px;
+    width: 100%;
     
     
 }
 .top-row-telephone{
     font-size: 12px;
-    width: 40%;
+    width: 22%;
 }
 .top-row-telephone > a{
-    margin-left: 10px;
+    margin-left: 0px;
     color: white;
     text-decoration: none;
 }
 
 .top-row-email{
     font-size: 12px;
-    width: 70%;
+    width: 44%;
 }
 
 .top-row-email > a{
-    margin-left: 5px;
+    margin-left: 0px;
     color: white;
     text-decoration: none;
 }
 
 .top-row-karachi{
     font-size: 12px;
-    margin-left: 20px;
-    width: 50%;
+    margin-left: 0px;
+    width: 20%;
 }
 
 .vision-container{
@@ -661,7 +682,107 @@ button{
         margin-top: 20px;
         
     }
+
+    .whoweare-header{
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        margin:0px 0px ;
+        width: 100%;
+    }
+    .whoweare-header-p{
+        display: flex;
+        justify-content: center;
+        font-size: 1.5em;
+    }
+    #whychoose{
+        color: black;
+        font-size: 1em;
+    }
+    #almustafa{
+        color: rgb(0, 162, 255);
+        font-size: 1em;
+    }
+    .whoweare{
+        margin:30px 0px 30px 0px  ;
+        width: 100%;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 50px;
+    }
+    .whoweare-content-points{
+        width: 100%;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+    }
+    
+    .whoweare-content{
+        width: 70%;
+        gap: 30px;
+    }
+
+    .img-whoweare{
+        width: 70%;
+    }
+
+    .accordion{
+        margin: 0px 0px;
+        margin-bottom: 30px;
+        
+        
+    }
+
+    #accordian-aboutus{
+        color: grey;
+        text-align: center;
+        letter-spacing: 3px;
+        font-family: sans-serif;
+    }
+
+    #accordian-heading{
+        font-family: sans-serif;
+        font-size: 2em;
+        font-weight: bolder;
+        text-align: center;
+        margin-bottom: 30px;
+    }
+
+
+    .feedback-msgs{
+        margin: 0px 0px;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        gap: 20px;
+        
+    }
+
+     .footer-cards{
+        width: 80%;
+    }
+
+    .academy-footer{
+        width: 60%;
+    }
+
+    .footer-gmail{
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+    
+    .footer-gmail span{
+        position: relative;
+        left: -13px;
+    }
 }
+
+
+/* pending : image is not center */
 
 
 
